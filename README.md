@@ -1,60 +1,20 @@
-# Hi, I'm Sri Krishna
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/sri-venkada-krishnan-s)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/Sri-Krishna-S)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:srivenkada.krishnan@gmail.com)
+![Kri311 terminal introduction, AI and Data Science at Amrita Vishwa Vidyapeetham, Coimbatore](assets/terminal.svg)
 
----
+<p><img src="assets/divider.svg" width="100%" alt=""></p>
 
-###  Academic Background
-**Course:** B.Tech in Artificial Intelligence and Data Science  
-**Institution:** Amrita Vishwa Vidyapeetham, Coimbatore
+<p><a href="https://github.com/Kri311/Meiporul"><picture><source media="(max-width: 600px)" srcset="assets/project-meiporul-compact.svg"><img src="assets/project-meiporul.svg" width="100%" alt="Meiporul — English and Tamil news clustering and grounded bilingual summaries"></picture></a><br>
+<a href="https://github.com/Kri311/Achilles-Search"><picture><source media="(max-width: 600px)" srcset="assets/project-achilles-compact.svg"><img src="assets/project-achilles.svg" width="100%" alt="Achilles-Search — Instant, dependency-free Windows file search in C17"></picture></a><br>
+<a href="https://github.com/Kri311/Quantum-chess-engine"><picture><source media="(max-width: 600px)" srcset="assets/project-chess-compact.svg"><img src="assets/project-chess.svg" width="100%" alt="Quantum-chess-engine — Classical chess evaluation and quantum simulation with Qiskit"></picture></a><br>
+<a href="https://github.com/Kri311/ros2-vacuum-robot-simulation"><picture><source media="(max-width: 600px)" srcset="assets/project-vacuum-compact.svg"><img src="assets/project-vacuum.svg" width="100%" alt="ros2-vacuum-robot-simulation — ROS 2 Humble vacuum simulation with LiDAR and RViz"></picture></a></p>
 
----
+<p><img src="assets/divider.svg" width="100%" alt=""></p>
 
-### Tech Stack
+![Tech stack. Java, Python, C, Node.js, Spark, Hadoop, Flask, CSS, HTML, JavaScript, PyTorch, TensorFlow, scikit-learn, AWS, Kafka, Azure, Arch Linux, Cassandra and Git](assets/stack.svg)
 
-**Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+<p><img src="assets/divider.svg" width="100%" alt=""></p>
 
-**AI & Machine Learning**  
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-FF6F00?style=flat&logo=keras&logoColor=white)
-![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-F9AB00?style=flat&logo=huggingface&logoColor=white)
+<p><a href="https://github.com/Kri311/Quantum-chess-engine/commits/main/"><img src="assets/contributions.svg" width="49%" alt="GitHub contribution terrain and latest commit"></a><img src="assets/divider-vertical.svg" width="2%" alt=""><img src="assets/problems.svg" width="49%" alt="LeetCode and NeetCode activity"></p>
 
-**Backend & Databases**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+<p><img src="assets/divider.svg" width="100%" alt=""></p>
 
-**Infrastructure & Tools**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) 
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white) 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white) 
-![ROS2](https://img.shields.io/badge/ROS2-22314E?style=flat&logo=ros&logoColor=white) 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) 
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat&logo=mathworks&logoColor=white) 
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white) 
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white) 
-
-
----
-
-### Currently, I'm working on
-
-```
--  Building AI/ML projects while documenting it in order to strengthen my fundamentals 
--  Solving DSA problem using java in leetcode {why java? : cuz its tuff} 
--  Exploring open-source AI/ML projects (like the pewdiepie's Odysseus)
-```
-
----
-
-###  Let's Connect
-And talk about politics & economic state of the world.   
-I'm open to Internships & collaborations, So let's collaborate ><
-*   **Email:** [srivenkada.krishnan@gmail.com](mailto:srivenkada.krishnan@gmail.com)
-*   **LinkedIn:** [Reach me out on LinkedIn](https://www.linkedin.com/in/sri-venkada-krishnan-s) 
+<p><img src="assets/duolingo.svg" width="49%" alt="Duolingo courses and current streak"><img src="assets/divider-vertical.svg" width="2%" alt=""><img src="assets/monkeytype.svg" width="49%" alt="Monkeytype latest result and typing record"></p>
