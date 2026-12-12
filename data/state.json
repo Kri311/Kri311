@@ -1,5 +1,6 @@
 {
   "github": {
+    "total": 406,
     "weeks": [
       [
         [
@@ -1588,19 +1589,61 @@
         ],
         [
           "2026-12-12",
-          0
+          6
         ]
       ]
     ],
-    "total": 400,
-    "checked": 1797067147,
     "repo": "Kri311/Quantum-chess-engine",
+    "commit": "2026-10-19T16:43:30.000+05:30",
     "branch": "main",
     "commits": 70,
-    "commit": "2026-10-19T16:43:30.000+05:30"
+    "checked": 1797074540
   },
   "monkey_profile": {
     "checked": 1797067147,
     "xp": 18449
+  },
+  "duolingo": {
+    "streak": 137,
+    "courses": [
+      {
+        "name": "Chinese (Simplified)",
+        "score": null,
+        "xp": 1139
+      },
+      {
+        "name": "English",
+        "score": null,
+        "xp": 14715
+      }
+    ],
+    "checked": 1797074540
+  },
+  "leetcode": {
+    "year_streak": 3,
+    "problem": "9. Palindrome Number",
+    "difficulty": "Easy",
+    "status": "Accepted",
+    "submitted": "1796745958",
+    "checked": 1797074540
+  },
+  "monkey_result": {
+    "latest": {
+      "wpm": 40.37,
+      "acc": 87.1,
+      "language": "english_25k",
+      "timestamp": 1796793551000,
+      "mode": "time",
+      "mode2": "30"
+    },
+    "best": {
+      "wpm": 40.37,
+      "acc": 87.1,
+      "language": "english_25k",
+      "timestamp": 1796793551000,
+      "mode": "time",
+      "mode2": "30"
+    },
+    "checked": 1797074540
   }
 }
