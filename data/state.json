@@ -4,36 +4,6 @@
     "weeks": [
       [
         [
-          "2025-12-07",
-          0
-        ],
-        [
-          "2025-12-08",
-          0
-        ],
-        [
-          "2025-12-09",
-          0
-        ],
-        [
-          "2025-12-10",
-          0
-        ],
-        [
-          "2025-12-11",
-          0
-        ],
-        [
-          "2025-12-12",
-          0
-        ],
-        [
-          "2025-12-13",
-          0
-        ]
-      ],
-      [
-        [
           "2025-12-14",
           0
         ],
@@ -1591,25 +1561,31 @@
           "2026-12-12",
           10
         ]
+      ],
+      [
+        [
+          "2026-12-13",
+          0
+        ]
       ]
     ],
     "repo": "Kri311/Kri311",
-    "commit": "2026-12-12T16:51:46.000+05:30",
+    "commit": "2026-12-12T17:03:59.000+05:30",
     "branch": "main",
-    "commits": 16,
-    "checked": 1797075282
+    "commits": 18,
+    "checked": 1797131145
   },
   "monkey_profile": {
-    "checked": 1797067147,
-    "xp": 18449
+    "xp": 19605,
+    "checked": 1797131145
   },
   "duolingo": {
-    "streak": 137,
+    "streak": 138,
     "courses": [
       {
         "name": "Chinese (Simplified)",
         "score": null,
-        "xp": 1139
+        "xp": 1205
       },
       {
         "name": "English",
@@ -1617,7 +1593,7 @@
         "xp": 14715
       }
     ],
-    "checked": 1797075282
+    "checked": 1797131145
   },
   "leetcode": {
     "year_streak": 3,
@@ -1625,25 +1601,25 @@
     "difficulty": "Easy",
     "status": "Accepted",
     "submitted": "1796745958",
-    "checked": 1797075282
+    "checked": 1797131145
   },
   "monkey_result": {
     "latest": {
-      "wpm": 40.37,
-      "acc": 87.1,
-      "language": "english_25k",
-      "timestamp": 1796793551000,
-      "mode": "time",
-      "mode2": "30"
+      "wpm": 52.93,
+      "acc": 93.93,
+      "language": "english_1k",
+      "timestamp": 1797075483000,
+      "mode": "words",
+      "mode2": "100"
     },
     "best": {
-      "wpm": 40.37,
-      "acc": 87.1,
-      "language": "english_25k",
-      "timestamp": 1796793551000,
-      "mode": "time",
-      "mode2": "30"
+      "wpm": 52.93,
+      "acc": 93.93,
+      "language": "english_1k",
+      "timestamp": 1797075483000,
+      "mode": "words",
+      "mode2": "100"
     },
-    "checked": 1797075282
+    "checked": 1797131145
   }
 }
