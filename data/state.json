@@ -1570,26 +1570,30 @@
         [
           "2026-12-14",
           0
+        ],
+        [
+          "2026-12-15",
+          0
         ]
       ]
     ],
     "repo": "Kri311/Kri311",
     "commit": "2026-12-12T17:03:59.000+05:30",
     "branch": "main",
-    "commits": 20,
-    "checked": 1797232217
+    "commits": 21,
+    "checked": 1797305924
   },
   "monkey_profile": {
-    "xp": 19605,
-    "checked": 1797232217
+    "xp": 20815,
+    "checked": 1797305924
   },
   "duolingo": {
-    "streak": 139,
+    "streak": 140,
     "courses": [
       {
         "name": "Chinese (Simplified)",
         "score": null,
-        "xp": 1235
+        "xp": 1259
       },
       {
         "name": "English",
@@ -1597,7 +1601,7 @@
         "xp": 14715
       }
     ],
-    "checked": 1797232217
+    "checked": 1797305924
   },
   "leetcode": {
     "year_streak": 3,
@@ -1605,14 +1609,14 @@
     "difficulty": "Easy",
     "status": "Accepted",
     "submitted": "1796745958",
-    "checked": 1797232217
+    "checked": 1797305924
   },
   "monkey_result": {
     "latest": {
-      "wpm": 52.93,
-      "acc": 93.93,
+      "wpm": 52.59,
+      "acc": 95.28,
       "language": "english_1k",
-      "timestamp": 1797075483000,
+      "timestamp": 1797304673000,
       "mode": "words",
       "mode2": "100"
     },
@@ -1624,6 +1628,6 @@
       "mode": "words",
       "mode2": "100"
     },
-    "checked": 1797232217
+    "checked": 1797305924
   }
 }
