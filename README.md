@@ -13,7 +13,7 @@
 
 <p><img src="assets/divider.svg" width="100%" alt=""></p>
 
-<p><a href="https://github.com/Kri311/Kri311/commits/main/"><img src="assets/contributions.svg" width="49%" alt="GitHub contribution terrain and latest commit"></a><img src="assets/divider-vertical.svg" width="2%" alt=""><img src="assets/problems.svg" width="49%" alt="LeetCode and NeetCode activity"></p>
+<p><a href="https://github.com/Kri311/LeetSync/commits/main/"><img src="assets/contributions.svg" width="49%" alt="GitHub contribution terrain and latest commit"></a><img src="assets/divider-vertical.svg" width="2%" alt=""><img src="assets/problems.svg" width="49%" alt="LeetCode and NeetCode activity"></p>
 
 <p><img src="assets/divider.svg" width="100%" alt=""></p>
 
