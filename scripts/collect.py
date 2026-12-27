@@ -58,6 +58,7 @@ def duolingo(user):
 def leetcode(user):
     url = "https://leetcode.com/graphql/"
     query = """query($u:String!){recentAcSubmissionList(username:$u,limit:1){title titleSlug timestamp}
+    recentSubmissionList(username:$u,limit:20){titleSlug}
     matchedUser(username:$u){userCalendar{streak}}}"""
     data = graphql(url, query, {"u": user})
     result = {"year_streak": data["matchedUser"]["userCalendar"]["streak"]}
@@ -67,6 +68,11 @@ def leetcode(user):
         question = graphql(url, q, {"s": sub["titleSlug"]})["question"]
         result.update(problem=question["questionFrontendId"] + ". " + sub["title"],
                       difficulty=question["difficulty"], status="Accepted", submitted=sub["timestamp"])
+        # LeetCode exposes the 20 most recent submissions, so a full window is only a lower bound.
+        recent = [r["titleSlug"] for r in data.get("recentSubmissionList") or []]
+        attempts = recent.count(sub["titleSlug"])
+        if attempts:
+            result["attempts"] = "20+" if attempts == 20 else attempts
     return result
 
 

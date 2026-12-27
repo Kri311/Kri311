@@ -1,0 +1,36 @@
+                                               :I::::::::*$:*:..
+                                         .:I:.........::::::::*::::::*:..
+                                  .   .I:...............::::::::::::::::::::::.. .
+                                  ..V:.:.         .......:::::::::::::::::::::::$$:
+                             .::**:......         .. . ...::.:::::::::::....:::::::*II*******:
+                   .:*:.......................   ..  .....:......::::::::..........:::::***********:***I.
+               .::.. ....  .........:::::::::::.......:::.:..........:..:....     ......:.:.:**V$:*::****$I
+           .::...................:::::***I****:::*:::::*:...... .............       ..........::...:******IF
+        :V::..............:::::::****II$VVVVVV$$V$$$$III*:..         ........          ................:.*$$V.
+ :*$$I::.:..............:::*****$$$VVVVVVVVVVVVVVFFFVVV$$:.....      .........         ........   ......:::*FFI.
+ ..:.:::....:..:::::::::**IIIII$$VVVVV$VV$$$I$I$$$$$$VVFF$I......      ........        ........      ....:::::FNI.
+ ........::..::..:********III$$$$VVVVVV$$$$VV$$V$$V$VVVFVMI*:.....       ....:.........::::.......     ...:::****$FFFFF*
+ :...........:::.:::::******$$$VVVVVVVV$$$VVVFVVVVVVVVVVVVNV::.....       ..........::I*I***I:::.....   ....:::**:**$FFVVF$.
+ ...........::::::::::***II$$$$VVVV$VVVVFFFFFVVV$$$$$$VVFFNN*::.:....      ...:::.:::IIVV$VVVV$I::..:...............*:*IIVV$I$.
+ .........::::::::::***III$$$VVVV$$$VVFFFVVVV$VV$$VVVFFNFFFV.:::::...        ....:::::$VFF$VFF:..:*$*.......:...........:***II$V:
+ ........:::::::::****II$$$VVVVVVVVFFFVVVV$VVVFVFFNNNNNNNN* .*..::::.......   .. ....*I$VN$$I*I$FNFNI:....::*V............::::I$V$.
+ .......:::::::::**IIII$$VVVVVVVFFFFFVVVVVVFFFFFFFFFI.        *.:::::::..... .      . :*VVN$NNFVFFFFFNNNNNNNNNMNF*:........:.:*$VVV..
+ ...:::::::::::***III$$$VVVVVVFFFFVVVVFFFFFFFFFNF$.            I:::::*:::::....     ...:$VVNFVFNFFFVFNNNNNNNNNNNNFNNNF$$$I.:.::*II$F
+ :....:::::::*I*III$VVVVVVVFVFFFVVVFFFFNNNNNNFN.             .  *..:::II::**...     . ..*$FFM*    .FFFNNNNNFNNMNNFFNFVFFVVF::..:::*VF: .
+ :::::::::****III$$$VVVVVFVVVFVVFFFFFNNNNNFNN.. .               . .::***V::$:...    ..:*:*IVVFI . .MFFFFVFNNNNNNFVFFFFFFFFFFI*:....*$F$.
+ ::::::****III$$$VVVVVVVVVVVVFFFFFNNNNNNMNN:                        .*I**IV*I:.........::::*$VVF  .VNFFFFNNFNNNNFNMNNNFFNNNFN$**::.::IFN.
+ :******I$$$$$$VV$VVVVVVVVFFFFFFNFFNNNNNN$.                              .*I$NF::...:........:I$FN**FFVFNNN.INFFFVFVNNVVFNFFN*.II*I***$NI
+ **IIIII$V$VVVVVVVVVFFVFFFFNNNNNNNNNNNNF.                                        :*I.::........:*$VFNNFFFFN: .FNVFNNNFVVFVNNNN...$$I*:IVN.
+ $$$$$$VVVVVVFFFFFFFFFFNNFNNNNNNNNFNFF                                                :$.::.....:::*IVFNFNN* . .NNNFMFVFVVVFNN:. .V$*:*$FN.
+ $VVVVVVVVFFFFFFFFFNFFFFNNNNNNNNNNFI.                                                    ::::.::**::::*$FNN*    .*NNNFFVVFVFNNN.  .VII**IVN..
+ VVVVVVVFFFFFFFFFFFNFNNNFFNNNNNNN:                                                          :**:.::::*I:$VF*     :MNNMFVVVFNMMN.    .$III$VN:.
+ VVFFVVFFFFFFFFFFNNNFNNNNNNNNF$..                                                             *:..:*I$$I:$VV:     INFNNNVVNNNNNV       :*I:
+ VFFFVFFFFVFFFFFNFNNNNNNNNFF.                                                                  .I:.***N$$F$$F:     :NNNNFVFFFNNN.
+ FFFFFFFFFFNFFFFFNNNNFNNN.   .                                                                .  FF:IN$***IVVN.    ..NFNNVVVVNNN.
+ FFFFFFNFFFNNFFNNNNNNI.                                                                         *$VIFVF$**:*VV.      NVNMNVVFNNF:
+ FFFFFFFFFNNNNNNMI                                                                              $V$$$FNV$II$$$.      FFNMMFFVFMM*
+ FFFFFFFNFNNF*                                                                                  .VI*I.. I$FN*.       IVFMN:FVVNNF
+ FFFFFFNN$.                                                                                      .VI                  INFNI I$VVN.
+ FFNFNI                                                                                                                  .   .
+ FFI
+ .
