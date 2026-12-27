@@ -73,7 +73,9 @@ def leetcode(user):
 def monkey_result(previous):
     key = "ApeKey " + os.environ["MONKEYTYPE_APE_KEY"]
     item = request("https://api.monkeytype.com/results/last", auth=key)["data"]
-    current = {k: item[k] for k in ("wpm", "acc", "language", "timestamp", "mode", "mode2")}
+    current = {k: item[k] for k in ("wpm", "acc", "timestamp", "mode", "mode2")}
+    # Monkeytype drops default values before storing a result, so plain English arrives without a language.
+    current["language"] = item.get("language", "english")
     best = previous.get("best", current)
     if (current["wpm"], current["acc"]) > (best["wpm"], best["acc"]):
         best = current
