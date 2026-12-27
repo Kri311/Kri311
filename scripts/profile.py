@@ -246,33 +246,41 @@ def projects():
 
 
 def stack():
-    shelves = {"Languages": "Java Python C", "Backend": "Node Spark Hadoop Flask", "Frontend": "CSS HTML JavaScript",
-               "AI/ML": "PyTorch TensorFlow sklearn", "Miscellaneous": "AWS Kafka Azure Arch Cassandra Git"}
-    names = {"Node": "Node.js", "sklearn": "scikit-learn", "Arch": "Arch Linux"}
+    # Every shelf holds five entries, so the tiles form a full grid that ends on the window's right margin.
+    shelves = {"Languages": "Python C Java Bash CUDA", "Backend": "FastAPI Node PostgreSQL Redis Spark",
+               "Frontend": "Next React JavaScript HTML CSS", "AI/ML": "PyTorch HuggingFace sklearn OpenCV NumPy",
+               "Miscellaneous": "Qiskit ROS CMake GitHubActions Git"}
+    names = {"Node": "Node.js", "Spark": "Apache Spark", "Next": "Next.js", "HuggingFace": "Hugging Face",
+             "sklearn": "scikit-learn", "ROS": "ROS 2", "GitHubActions": "GitHub Actions"}
     for w in (WIDE, COMPACT):
         small = w == COMPACT
-        edge, tile, art = (20, 45, 29) if small else (24, 54, 34)
+        edge, left, gap, high, art = (20, 20, 5, 72, 30) if small else (24, 188, 12, 84, 38)
+        wide = (w-edge-left-4*gap)/5
         body = chrome(w) + prompt(edge, 62 if small else 78, "cat .techstack", 13 if small else 15.5)
-        row = 80 if small else 88
-        top = 88 if small else 104
-        left = edge if small else 196
-        gap = (w-edge-left-tile)/5 if small else (w-edge-left)/6
+        top, row = (86, high+30) if small else (102, high+gap)
         for i, (label, items) in enumerate(shelves.items()):
             y = top + i*row
-            body += txt(edge, y+5, label, 12.5, GREEN) if small else txt(edge, y+tile/2+5, label, 15.5, GREEN)
-            y += 14 if small else 0
+            body += txt(edge, y+6, label, 12.5, GREEN) if small else txt(edge, y+high/2+5, label, 15.5, GREEN)
+            y += 15 if small else 0
             for j, item in enumerate(items.split()):
-                x = left + j*gap + (0 if small else (gap-tile)/2)
+                x = left + j*(wide+gap)
+                middle = x + wide/2
                 (pw, ph), _ = png(item)
-                # Equal optical weight: wide marks may run a little wider, tall marks a little taller.
-                scale = min(art*1.24/pw, art*1.06/ph, art*1.02/(pw*ph)**.5)
+                # Equal optical size: marks share one area, and none may outgrow the art box.
+                scale = min(art*1.3/pw, art*1.08/ph, art/(pw*ph)**.5)
                 iw, ih = pw*scale, ph*scale
-                cell = f'<rect x="{x:.1f}" y="{y}" width="{tile}" height="{tile}" rx="11" fill="#272b28" stroke="#3b443d"/>'
-                cell += picture(item, round(x+(tile-iw)/2, 1), round(y+(tile-ih)/2, 1), round(iw, 1), round(ih, 1))
-                if not small:
-                    cell += txt(round(x+tile/2, 1), y+tile+16, names.get(item, item), 11.5, MUTED, "middle")
+                cell = f'<rect x="{x:.1f}" y="{y}" width="{wide:.1f}" height="{high}" rx="{9 if small else 12}" fill="#272b28" stroke="#3b443d"/>'
+                cell += picture(item, round(middle-iw/2, 1), round(y+(24 if small else 33)-ih/2, 1), round(iw, 1), round(ih, 1))
+                name = names.get(item, item)
+                if small:
+                    lines = ["scikit-", "learn"] if item == "sklearn" else name.split(" ") if len(name) > 10 else [name]
+                    for k, line in enumerate(lines):
+                        cell += txt(round(middle, 1), y+(59 if len(lines) == 1 else 54+k*10.5), line, 9, "#c3cfc6", "middle")
+                else:
+                    cell += txt(round(middle, 1), y+high-12, name, 12, "#c3cfc6", "middle")
                 body += arrive(cell, 1.2+i*.12+j*.05)
-        save("stack"+"-compact"*small, w, top+len(shelves)*row+(8 if small else 4), "Technology stack", body)
+        end = top + 4*row + high + (15 if small else 0)
+        save("stack"+"-compact"*small, w, end+(20 if small else 24), "Technology stack", body)
 
 
 def dividers():

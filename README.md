@@ -10,7 +10,7 @@
 
 <p><picture><source media="(max-width: 600px)" srcset="assets/divider-compact.svg"><img src="assets/divider.svg" width="100%" align="top" alt=""></picture></p>
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/stack-compact.svg"><img src="assets/stack.svg" width="100%" align="top" alt="Tech stack. Languages: Java, Python, C. Backend: Node.js, Spark, Hadoop, Flask. Frontend: CSS, HTML, JavaScript. AI/ML: PyTorch, TensorFlow, scikit-learn. Miscellaneous: AWS, Kafka, Azure, Arch Linux, Cassandra, Git"></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/stack-compact.svg"><img src="assets/stack.svg" width="100%" align="top" alt="Tech stack. Languages: Python, C, Java, Bash, CUDA. Backend: FastAPI, Node.js, PostgreSQL, Redis, Apache Spark. Frontend: Next.js, React, JavaScript, HTML, CSS. AI/ML: PyTorch, Hugging Face, scikit-learn, OpenCV, NumPy. Miscellaneous: Qiskit, ROS 2, CMake, GitHub Actions, Git"></picture></p>
 
 <p><picture><source media="(max-width: 600px)" srcset="assets/divider-compact.svg"><img src="assets/divider.svg" width="100%" align="top" alt=""></picture></p>
 
